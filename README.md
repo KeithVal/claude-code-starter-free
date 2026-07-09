@@ -73,7 +73,14 @@ echo '{"tool_input":{"command":"sudo rm -rf /"}}' | .claude/hooks/guard-dangerou
 - 無人スケジュールタスクの組み方・事故らないための設計と、`--target` 一発で導入する `install.sh`
 - サブエージェント / スキル / MCP テンプレート
 
-👉 **フル版と実戦運用ガイドは近日公開予定です。** 公開の告知は本リポジトリの [Releases](../../releases) と、著者ページ（[note](https://note.com/keithval) / [GitHub](https://github.com/KeithVal)）で行います。⭐ Star しておくと更新に気づけます。
+👉 **実戦運用ガイド（有料本）は公開中です。**
+
+📖 『Claude Code 実戦運用ガイド ― 動く設定・Hooks・無人運転』（全9章 / Zenn）
+　→ https://zenn.dev/keithval/books/claude-code-ops-guide
+
+いまは **先行価格** で公開しています（章の追記に合わせて値上げ予定）。掲載コードはすべて実際に動かして検証したもので、この本自体が本書で解説する無人スケジュールタスクによって整備・改訂されています。
+
+更新の告知は本リポジトリの [Releases](../../releases) と、著者ページ（[note](https://note.com/keithval) / [GitHub](https://github.com/KeithVal)）でも行います。⭐ Star しておくと更新に気づけます。
 
 ## ライセンス
 
